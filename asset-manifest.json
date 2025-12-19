@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/Profile_Cart/static/css/main.e6c13ad2.css",
+    "main.js": "/Profile_Cart/static/js/main.c9923076.js",
+    "static/js/453.1e5c8aaf.chunk.js": "/Profile_Cart/static/js/453.1e5c8aaf.chunk.js",
+    "static/media/IMG_0062.jpeg": "/Profile_Cart/static/media/IMG_0062.cb1d8bb9ea34e8ea4e03.jpeg",
+    "static/media/IMG_0867.jpeg": "/Profile_Cart/static/media/IMG_0867.2428788284fad79e78d4.jpeg",
+    "static/media/IMG_0905.jpeg": "/Profile_Cart/static/media/IMG_0905.57c2b90e1fefe8cf9804.jpeg",
+    "static/media/IMG_0920.jpeg": "/Profile_Cart/static/media/IMG_0920.e81d058bb2dbca09c823.jpeg",
+    "static/media/IMG_0932.jpeg": "/Profile_Cart/static/media/IMG_0932.4effb78f83860b9968ef.jpeg",
+    "static/media/IMG_9889.jpeg": "/Profile_Cart/static/media/IMG_9889.33673f1828bc0276c2fd.jpeg",
+    "static/media/IMG_9875.jpeg": "/Profile_Cart/static/media/IMG_9875.e6367a8043336c432879.jpeg",
+    "static/media/kapi.jpeg": "/Profile_Cart/static/media/kapi.62261fb3a1a49cd7abed.jpeg",
+    "index.html": "/Profile_Cart/index.html",
+    "main.e6c13ad2.css.map": "/Profile_Cart/static/css/main.e6c13ad2.css.map",
+    "main.c9923076.js.map": "/Profile_Cart/static/js/main.c9923076.js.map",
+    "453.1e5c8aaf.chunk.js.map": "/Profile_Cart/static/js/453.1e5c8aaf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.c9923076.js"
+  ]
+}
